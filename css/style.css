@@ -1,0 +1,72 @@
+/* Main Application Background   */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: #101426;
+    color: white;
+}
+
+/* Main Title                    */
+h1 {
+    color: #a78bfa !important;
+    text-align: center;
+    font-size: 42px !important;
+}
+
+/* Subheadings                   */
+h2, h3 {
+    color: #c4b5fd !important;
+}
+
+/* Text Area                     */
+[data-testid="stTextArea"] textarea {
+    background-color: #252d4a !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    border: 1px solid #8b5cf6 !important;
+    border-radius: 12px !important;
+    caret-color: #ffffff !important;
+}
+
+/* Text Area Label */
+[data-testid="stTextArea"] label {
+    color: #a5b4fc !important;
+}
+
+/* Buttons                       */
+.stButton button {
+    background-color: #7c3aed !important;
+    color: white !important;
+    border-radius: 10px !important;
+    border: none !important;
+}
+
+/* Widget Labels                 */
+[data-testid="stWidgetLabel"] p {
+    color: #a5b4fc !important;
+    font-weight: 600;
+}
+/* Layout                        */
+.block-container {
+    padding-top: 1rem !important;
+}
+
+/* Hide Heading Anchor Icons     */
+[data-testid="stHeaderActionElements"] {
+    display: none !important;
+}
+.app-title {
+    text-align: center;
+    color: #a5b4fc !important;
+    font-size: 42px;
+    font-weight: 700;
+    padding-top: 55px !important;
+    margin-bottom: 10px;
+}
+
+.app-subtitle {
+    text-align: center;
+    color: #a5b4fc !important;
+    font-size: 18px;
+    margin-top: 0;
+    padding-bottom: 20px;
+}
