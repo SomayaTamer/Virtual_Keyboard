@@ -1,6 +1,6 @@
-streamlit
-streamlit-webrtc
-opencv-python-headless
+streamlit==1.69.0
+streamlit-webrtc==0.79.1
+opencv-python-headless==4.11.0.86
 mediapipe==0.10.21
 numpy==1.26.4
 av
