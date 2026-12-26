@@ -4,7 +4,7 @@ THUMB_TIP = 4
 INDEX_TIP = 8
 
 # Selected from notebook experiments
-#PINCH_THRESHOLD = 0.34
+#PINCH_THRESHOLD = 0.34 / 0.07128257060001571
 # which wasnt the ideal when i did the live web came test so i found the ideal to be:
 PINCH_THRESHOLD = 0.038
 
