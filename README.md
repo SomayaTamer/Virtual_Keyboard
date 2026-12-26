@@ -1,0 +1,794 @@
+# ⌨️ Virtual Gesture Keyboard
+
+**A real-time, touchless virtual keyboard powered by Computer Vision and Hand Gesture Recognition.**
+
+Move your index finger over a virtual keyboard, hover over a key, and pinch your thumb and index finger to type. The application uses MediaPipe for real-time hand tracking and OpenCV for image processing, with Streamlit providing the interactive web interface.
+
+<p align="center">
+  <em>Type naturally using hand gestures — no physical keyboard required.</em>
+</p>
+
+---
+
+## 📌 Table of Contents
+
+1. [Project Overview](#-project-overview)
+2. [Project Objectives](#-project-objectives)
+3. [How It Works](#-how-it-works)
+4. [Features](#-features)
+5. [Technologies Used](#-technologies-used)
+6. [System Architecture](#-system-architecture)
+7. [Hand Tracking and Gesture Recognition](#-hand-tracking-and-gesture-recognition)
+8. [Gesture Recognition Logic](#-gesture-recognition-logic)
+9. [Project Structure](#-project-structure)
+10. [Jupyter Notebook and Experiments](#-jupyter-notebook-and-experiments)
+11. [Model Evaluation](#-model-evaluation)
+12. [Installation and Setup](#-installation-and-setup)
+13. [Running the Application](#-running-the-application)
+14. [Deployment](#-deployment)
+15. [Future Improvements](#-future-improvements)
+16. [Inspiration and References](#-inspiration-and-references)
+17. [Demo](#-demo)
+18. [Acknowledgments](#-acknowledgments)
+
+---
+
+## 📖 Project Overview
+
+The Virtual Gesture Keyboard is a computer vision application that allows users to interact with a virtual QWERTY keyboard using hand gestures.
+
+Instead of physically pressing keys, users control the keyboard through their webcam. The system tracks hand movements, identifies the positions of specific fingertips, and recognizes pinch gestures to simulate key presses.
+
+The project combines **MediaPipe Hand Tracking, OpenCV, and a custom rule-based gesture recognition system** to create a real-time touchless typing experience.
+
+The application provides visual feedback during interaction, including hand landmarks, fingertip positions, the currently hovered key, the detected gesture, and the distance between the thumb and index fingertips.
+
+The project also includes a Jupyter Notebook documenting the experimentation, analysis, preprocessing, threshold selection, and evaluation process behind the gesture recognition system.
+
+## 🎯 Project Objectives
+
+The main objectives of this project are:
+
+- Develop a real-time hand tracking system using computer vision.
+- Detect and extract the 21 hand landmarks provided by MediaPipe.
+- Identify specific fingertip positions for gesture interaction.
+- Implement a custom pinch gesture recognition algorithm.
+- Calculate the Euclidean distance between the thumb and index fingertips.
+- Develop an interactive virtual QWERTY keyboard.
+- Implement hover-based key selection and pinch-based typing.
+- Provide real-time visual feedback through the webcam.
+- Evaluate gesture recognition performance using multiple test images and classification metrics.
+- Deploy the application through Streamlit Community Cloud.
+
+---
+
+## 🖥️ How It Works
+
+The application follows a **Hover + Pinch interaction mechanism**.
+
+1. The webcam captures the user's hand in real time.
+2. MediaPipe detects the hand and extracts its 21 landmarks.
+3. The system identifies the index fingertip (landmark 8) and thumb tip (landmark 4).
+4. The index fingertip acts as the cursor and moves across the virtual keyboard.
+5. The key underneath the index fingertip becomes highlighted.
+6. The user brings the thumb and index finger together to perform a pinch gesture.
+7. The gesture recognition system detects the pinch and registers the hovered key.
+8. The selected character is added to the typed text.
+9. The user releases the pinch before selecting another key.
+
+Special keyboard keys are also supported:
+
+| Key | Function |
+|---|---|
+| SPACE | Inserts a space |
+| BACKSPACE | Deletes the last character |
+| DELETE | Deletes the last character |
+| ENTER | Inserts a new line |
+| Letter keys | Add the selected character |
+
+The application uses a pinch transition to register a key press only once per pinch action. The user must release the pinch before another key can be registered.
+
+---
+
+## ✨ Features
+
+### Real-Time Hand Tracking
+- Webcam-based hand detection using MediaPipe.
+- Detection of 21 hand landmarks.
+- Real-time landmark visualization.
+- Tracking of the thumb and index fingertips.
+
+### Gesture Recognition
+- Custom pinch gesture recognition.
+- Euclidean distance calculation between fingertips.
+- Configurable pinch threshold.
+- Real-time gesture classification.
+
+### Interactive Virtual Keyboard
+- QWERTY keyboard layout.
+- Index-finger cursor positioning.
+- Hover-based key highlighting.
+- Pinch-based key selection.
+- SPACE, BACKSPACE, DELETE, and ENTER functionality.
+
+### Visual Feedback
+- Mirrored webcam feed for natural interaction.
+- Yellow circle around the index fingertip.
+- Blue/orange circle around the thumb fingertip.
+- Highlighted hovered key.
+- Live gesture status.
+- Live fingertip distance.
+- Currently hovered key.
+- Live typed-text preview.
+
+### Text Display
+- Displays the entered text underneath the webcam.
+- Updates the displayed text periodically.
+- Preserves typed text in shared application state.
+
+### User Interface
+- Streamlit-based web interface.
+- Custom CSS styling.
+- Blue and sky-blue visual theme.
+- Responsive page layout.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python 3.12 | Main programming language |
+| OpenCV | Image processing, webcam frames, drawing, and visualization |
+| MediaPipe | Pretrained hand detection and landmark tracking |
+| NumPy | Numerical operations |
+| Pandas | Landmark data and evaluation tables |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Confusion matrices and evaluation metrics |
+| Streamlit | Interactive web application |
+| Streamlit-WebRTC | Real-time webcam streaming |
+| PyAV | Video frame processing |
+| Threading | Shared state synchronization |
+| Jupyter Notebook | Experimentation and documentation |
+| Git and GitHub | Version control and project hosting |
+| Streamlit Community Cloud | Application deployment |
+
+---
+
+## 🏗️ System Architecture
+
+The project is divided into separate modules to keep image processing, hand tracking, gesture recognition, and keyboard interaction organized.
+
+### Application Workflow
+
+```text
+                  Webcam Input
+                       |
+                       v
+                Video Frame Capture
+                       |
+                       v
+                 Frame Preprocessing
+                 (OpenCV / RGB)
+                       |
+                       v
+                MediaPipe Hand Tracking
+                       |
+                       v
+               Extract 21 Hand Landmarks
+                       |
+                       v
+             Identify Thumb and Index Tips
+                  (Landmarks 4 and 8)
+                       |
+              +--------+--------+
+              |                 |
+              v                 v
+       Index Finger       Thumb-Index
+       Cursor Position    Distance Calculation
+              |                 |
+              v                 v
+       Keyboard Hover      Gesture Recognition
+              |                 |
+              +--------+--------+
+                       |
+                       v
+                 Pinch Detection
+                       |
+                       v
+               Register Selected Key
+                       |
+                       v
+                 Update Typed Text
+                       |
+                       v
+             Streamlit User Interface
+```
+
+### Module Responsibilities
+
+**1. `preprocess.py`**
+
+Responsible for preparing incoming webcam frames before hand detection.
+
+- Resizes frames to the configured dimensions.
+- Converts images from BGR to RGB.
+- Handles empty frames.
+
+**2. `hand_tracking.py`**
+
+Responsible for initializing and managing MediaPipe Hands.
+
+- Initializes the pretrained hand tracking solution.
+- Detects hands in incoming frames.
+- Extracts hand landmarks.
+- Draws hand connections and landmarks.
+
+**3. `predict.py`**
+
+Contains the custom gesture recognition logic.
+
+- Calculates the distance between thumb and index fingertips.
+- Compares the distance against the pinch threshold.
+- Returns the detected gesture and distance.
+
+**4. `keyboard.py`**
+
+Handles the virtual keyboard.
+
+- Defines the QWERTY keyboard layout.
+- Calculates key positions.
+- Draws keyboard keys.
+- Detects the key underneath the index fingertip.
+- Highlights hovered keys.
+
+**5. `app.py`**
+
+Connects all modules into the final application.
+
+- Configures Streamlit.
+- Loads the custom CSS.
+- Captures and processes webcam frames.
+- Coordinates hand tracking and gesture recognition.
+- Handles keyboard interactions.
+- Maintains typed text.
+- Displays the final interface.
+
+---
+
+## ✋ Hand Tracking and Gesture Recognition
+
+### MediaPipe Hand Tracking
+
+The project uses Google's pretrained MediaPipe Hands solution.
+
+The model detects a hand and identifies **21 landmarks**, representing important hand joints and fingertip positions.
+
+Each landmark contains three coordinates:
+
+- **X:** Horizontal position.
+- **Y:** Vertical position.
+- **Z:** Relative depth.
+
+The X and Y coordinates are normalized relative to the image dimensions.
+
+The two landmarks used for gesture recognition are:
+
+| Landmark | ID | Purpose |
+|---|---:|---|
+| Thumb Tip | 4 | First point used for pinch detection |
+| Index Finger Tip | 8 | Cursor position and second point for pinch detection |
+
+The remaining landmarks are used to visualize the hand structure and provide additional tracking information.
+
+### MediaPipe Model Components
+
+MediaPipe Hands uses two main model components:
+
+1. **Palm Detection Model:** Locates the palm and identifies the hand region.
+2. **Hand Landmark Model:** Estimates the 21 hand landmarks within the detected hand region.
+
+The project uses the pretrained implementation rather than training these models from scratch.
+
+**Original resources:**
+- [Google MediaPipe Hand Landmarker Documentation](https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker)
+- [MediaPipe Hands Research Paper](https://arxiv.org/abs/2006.10214)
+- [MediaPipe Hand Tracking Model Card](https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Hand%20Tracking%20%28Lite_Full%29%20with%20Fairness%20Oct%202021.pdf)
+
+---
+
+## 🧠 Gesture Recognition Logic
+
+This project does not train a separate deep learning classifier for gestures.
+
+Instead, it uses MediaPipe's pretrained hand tracking model to extract landmarks and implements a custom rule-based recognition algorithm.
+
+### Euclidean Distance
+
+The distance between the thumb tip and index fingertip is calculated using the Euclidean distance formula:
+
+\[
+d = \sqrt{(x_4-x_8)^2+(y_4-y_8)^2}
+\]
+
+Where:
+
+- \(x_4,y_4\): Thumb tip coordinates.
+- \(x_8,y_8\): Index fingertip coordinates.
+- \(d\): Distance between the two fingertips.
+
+### Classification Rules
+
+The calculated distance is compared against a configurable pinch threshold.
+
+| Condition | Classification |
+|---|---|
+| Distance below the threshold | Pinching |
+| Distance greater than or equal to the threshold | Not Pinching |
+
+The application currently uses a pinch threshold of **0.035**.
+
+This threshold was selected through experimentation and live webcam testing.
+
+### Why Use a Distance Threshold?
+
+When the thumb and index finger move closer together, their Euclidean distance decreases.
+
+This makes the distance a simple and computationally efficient feature for distinguishing between an open-finger position and a pinch gesture.
+
+The approach avoids the need to train a separate gesture classification model.
+
+---
+
+## 📁 Project Structure
+
+```text
+Virtual_Keyboard/
+│
+├── assets/
+│   ├── image2.png
+│   ├── image3.png
+│   ├── open_hand_2.jfif
+│   ├── open_hand_3.jfif
+│   ├── pinch_hand_2.jfif
+│   └── pinch_hand_3.webp
+│
+├── css/
+│   └── style.css
+│
+├── model/
+│   ├── __init__.py
+│   ├── hand_tracking.py
+│   ├── keyboard.py
+│   ├── predict.py
+│   └── preprocess.py
+│
+├── notebooks/
+│   ├── MediaPipe_Notebook_Google_setupGuide/
+│   │   └── hand_landmarker.ipynb
+│   │
+│   └── Virtual_Keyboard.ipynb
+│
+├── app.py
+├── README.md
+├── requirements.txt
+├── packages.txt
+├── .gitignore
+└── venv/                    # Local virtual environment (not committed)
+```
+
+### Folder Description
+
+| Folder/File | Description |
+|---|---|
+| `assets/` | Sample open-hand and pinch-gesture images used for experimentation and testing |
+| `css/` | Custom styling for the Streamlit application |
+| `model/` | Hand tracking, preprocessing, prediction, and keyboard modules |
+| `notebooks/` | Main experimentation notebook and MediaPipe setup guide |
+| `app.py` | Main Streamlit application |
+| `requirements.txt` | Python package dependencies |
+| `packages.txt` | Linux system dependencies required by Streamlit Cloud |
+| `.gitignore` | Excludes virtual environments and unnecessary generated files |
+| `venv/` | Local isolated Python environment |
+
+---
+
+## 📓 Jupyter Notebook and Experiments
+
+The project includes a Jupyter Notebook that documents the development and experimentation process behind the final application.
+
+The notebook is organized into the following sections.
+
+### 1. Import Modules
+
+Imports the libraries required for:
+
+- Image processing.
+- Hand tracking.
+- Data analysis.
+- Visualization.
+- Gesture recognition.
+- Evaluation.
+
+### 2. Loading Data and Initializing the Pretrained Model
+
+Initializes MediaPipe Hands and configures:
+
+- Static image mode.
+- Maximum number of hands.
+- Model complexity.
+- Minimum detection confidence.
+- Minimum tracking confidence.
+
+The project does not require a conventional training dataset because it uses a pretrained hand tracking model and real-time webcam frames.
+
+### 3. Analysis and Visualization
+
+This section explores hand detection and the relationship between the thumb and index fingertips.
+
+It includes:
+
+- Image selection through webcam, file upload, or sample images.
+- Hand detection.
+- Landmark visualization.
+- Extraction of the 21 landmark coordinates.
+- X-Y coordinate scatter plots.
+- Z-coordinate visualization.
+- Open-hand and pinch-gesture comparisons.
+- Fingertip distance calculations.
+- Pinch threshold selection.
+- Gesture distance visualization.
+
+### 4. Preprocessing
+
+Explores the preprocessing steps required for consistent image handling.
+
+Includes:
+
+- Image resizing.
+- Landmark coordinate extraction.
+- Normalized coordinate analysis.
+- Handling missing hand detections.
+- Fingertip coordinate extraction.
+- Preparing webcam frames for real-time processing.
+
+MediaPipe already provides normalized landmark coordinates, so the project uses these directly for distance calculations.
+
+### 5. Model Building
+
+Implements the gesture recognition logic.
+
+The notebook:
+
+- Reuses the pretrained MediaPipe hand tracking model.
+- Implements the baseline rule-based pinch classifier.
+- Tests gesture recognition on individual images.
+- Experiments with different pinch thresholds.
+- Tests the recognition logic on six sample images.
+
+### 6. Evaluation
+
+Evaluates the recognition algorithm using:
+
+- Confusion matrices.
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+
+The notebook compares the original threshold of 0.1 against the updated experimental threshold of 0.07128257060001571.
+
+### 7. Exporting the Model
+
+Since the project uses MediaPipe's pretrained hand tracking model and a custom rule-based classifier, no custom model training checkpoints or weights need to be exported.
+
+The gesture recognition logic is implemented directly in Python, while MediaPipe provides the pretrained hand tracking functionality.
+
+---
+
+## 📊 Model Evaluation
+
+The initial gesture recognition system used a threshold of 0.1.
+
+During testing, some pinch images were incorrectly classified because their fingertip distances exceeded the original threshold.
+
+The threshold was subsequently adjusted to 0.07128257060001571 for the notebook's six-image experiment.
+
+### Experimental Results
+
+| Metric | Original Threshold (0.1) | Updated Threshold (0.07128257060001571) |
+|---|---:|---:|
+| Accuracy | 66.67% | 100% |
+| Correct Predictions | 4/6 | 6/6 |
+
+The updated threshold improved classification performance on the six selected sample images.
+
+**Important evaluation note:** These results represent a small experimental image set. The updated threshold was selected using the same images used for evaluation, so the 100% result should not be interpreted as proof of generalization to unseen hands or different environments.
+
+Additional testing is needed to evaluate performance under different lighting conditions, camera distances, hand positions, and users.
+
+### Threshold Configuration
+
+The notebook's experimental threshold and the application's live webcam threshold are currently different:
+
+| Component | Threshold |
+|---|---:|
+| Notebook experiment | 0.07128257060001571 |
+| Streamlit application | 0.035 |
+
+The application threshold was calibrated separately for live interaction. These values should not be treated as directly comparable without testing the same images and preprocessing pipeline.
+
+---
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+Before setting up the project, make sure you have:
+
+- Python 3.12.
+- Git.
+- Visual Studio Code or another Python IDE.
+- A webcam.
+- A working internet connection for installing dependencies.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/SomayaTamer/Virtual_Keyboard.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd Virtual_Keyboard
+```
+
+### 2. Create a Virtual Environment
+
+A virtual environment is recommended to isolate the project's dependencies.
+
+```bash
+py -3.12 -m venv venv
+```
+
+### 3. Activate the Virtual Environment
+
+On Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 4. Upgrade pip
+
+```bash
+python -m pip install --upgrade pip
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Register the Jupyter Kernel
+
+To use the same virtual environment for the notebook:
+
+```bash
+python -m ipykernel install --user --name virtual-keyboard --display-name "Python (Virtual Keyboard)"
+```
+
+### 7. Select the Correct Kernel
+
+In Visual Studio Code:
+
+1. Open `notebooks/Virtual_Keyboard.ipynb`.
+2. Click **Select Kernel**.
+3. Choose **Python Environments**.
+4. Select the interpreter inside the project's `venv` folder or select `Python (Virtual Keyboard)`.
+5. Confirm that the selected interpreter points to the project's virtual environment.
+
+The notebook and Streamlit application can use the same virtual environment.
+
+### Why Python 3.12?
+
+During development, dependency conflicts were encountered involving MediaPipe, TensorFlow, Streamlit, and Protobuf.
+
+For example:
+
+- MediaPipe 0.10.21 requires Protobuf below version 5.
+- TensorFlow 2.20.0 requires a newer Protobuf version.
+- Some newer Streamlit versions also require Protobuf 5 or newer.
+- MediaPipe 0.10.21 does not provide a compatible wheel for Python 3.14.
+
+Using Python 3.12 and the pinned project dependencies helped establish a compatible environment for the final application.
+
+**Note:** The final application environment does not need TensorFlow. It is not used by the current gesture recognition implementation.
+
+---
+
+## ▶️ Running the Application
+
+Make sure the virtual environment is activated.
+
+From the project's root directory, run:
+
+```bash
+streamlit run app.py
+```
+
+Streamlit will start the application and open it in your default browser.
+
+If the browser does not open automatically, navigate to:
+
+```text
+http://localhost:8501
+```
+
+### Using the Virtual Keyboard
+
+1. Allow webcam access when prompted by the browser.
+2. Position your hand in front of the webcam.
+3. Move your index finger over the desired key.
+4. Wait for the key to become highlighted.
+5. Pinch your thumb and index finger to select the key.
+6. Release the pinch before selecting another key.
+7. Continue typing.
+8. Use SPACE, BACKSPACE, DELETE, and ENTER when needed.
+9. View your typed text underneath the webcam display.
+
+---
+
+## ☁️ Deployment
+
+The application is deployed using **Streamlit Community Cloud**.
+
+Deployment link:
+
+[Virtual Gesture Keyboard – Live Application](https://virtual-gesture-keyboard.streamlit.app/)
+
+### Deployment Configuration
+
+| Setting | Value |
+|---|---|
+| Platform | Streamlit Community Cloud |
+| Repository | `SomayaTamer/Virtual_Keyboard` |
+| Branch | `main` |
+| Main file | `app.py` |
+| Python version | 3.12 |
+
+### System Dependencies
+
+The project includes a `packages.txt` file for Linux system dependencies required by OpenCV:
+
+```text
+libgl1
+libglib2.0-0
+```
+
+These packages address missing system libraries that can prevent OpenCV from importing on Streamlit Cloud.
+
+### Deployment Steps
+
+1. Push the latest project changes to GitHub.
+2. Open [Streamlit Community Cloud](https://share.streamlit.io/).
+3. Create a new application.
+4. Connect the GitHub repository.
+5. Select the `main` branch.
+6. Set the main file path to `app.py`.
+7. Select Python 3.12 in Advanced Settings.
+8. Deploy the application.
+
+Streamlit Cloud installs the dependencies listed in `requirements.txt` and the system packages listed in `packages.txt`.
+
+**Note:** Webcam access in the deployed application depends on browser permissions and the WebRTC connection.
+
+---
+
+## 🚀 Future Improvements
+
+Although the current application uses a distance-based pinch recognition algorithm, several improvements could make the system more robust and flexible.
+
+### 1. Advanced Hand Gesture Recognition Architecture
+
+Explore a more advanced hand gesture recognition approach inspired by:
+
+[Kinivi – Hand Gesture Recognition Using MediaPipe](https://github.com/kinivi/hand-gesture-recognition-mediapipe)
+
+The repository demonstrates a MediaPipe-based hand gesture recognition architecture that can serve as inspiration for future experimentation.
+
+The goal would be to explore a more advanced recognition pipeline using extracted hand landmark features and a trained gesture classification model, rather than relying exclusively on a manually selected distance threshold.
+
+Possible future experiments include:
+
+- Extracting hand landmark features.
+- Preparing a labeled gesture dataset.
+- Training a gesture classification model.
+- Comparing the trained classifier against the current rule-based approach.
+- Evaluating recognition accuracy across different users and hand positions.
+
+This architecture is a future exploration and is **not currently implemented** in this project.
+
+### 2. Improved Gesture Recognition
+
+- Test more gesture types.
+- Improve pinch detection consistency.
+- Explore adaptive thresholds.
+- Reduce false key selections.
+- Add gesture smoothing and temporal filtering.
+
+### 3. Expanded Keyboard Functionality
+
+- Add lowercase and uppercase modes.
+- Add numbers and symbols.
+- Add additional keyboard layouts.
+- Add customizable keyboard sizes.
+- Improve key interaction and selection feedback.
+
+### 4. Improved User Experience
+
+- Add a clear-text button.
+- Add a gesture sensitivity setting.
+- Improve webcam responsiveness.
+- Add user calibration.
+- Improve support for different lighting conditions and camera positions.
+
+### 5. Performance Improvements
+
+- Optimize frame preprocessing.
+- Reduce unnecessary processing.
+- Improve tracking stability.
+- Explore more efficient gesture recognition architectures.
+
+---
+
+## 📚 Inspiration and References
+
+The following resources were used for learning, implementation, and future exploration.
+
+| Resource | Purpose |
+|---|---|
+| [Google MediaPipe](https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker) | Hand detection and landmark tracking |
+| [MediaPipe Hands Research Paper](https://arxiv.org/abs/2006.10214) | Understanding the hand tracking architecture |
+| [MediaPipe Hand Tracking Model Card](https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Hand%20Tracking%20%28Lite_Full%29%20with%20Fairness%20Oct%202021.pdf) | Model information |
+| [Kinivi – Hand Gesture Recognition Using MediaPipe](https://github.com/kinivi/hand-gesture-recognition-mediapipe) | Inspiration for a more advanced future gesture recognition architecture |
+| [OpenCV Documentation](https://docs.opencv.org/) | Image processing and computer vision |
+| [Streamlit Documentation](https://docs.streamlit.io/) | Web application development |
+| [Streamlit-WebRTC](https://github.com/whitphx/streamlit-webrtc) | Real-time webcam streaming |
+
+---
+
+## 🎥 Demo
+
+A demonstration of the Virtual Gesture Keyboard will be added here.
+
+**[PLACEHOLDER – Add project demonstration video or GIF here]**
+
+Suggested demonstration sequence:
+
+1. Launching the application.
+2. Allowing webcam access.
+3. Detecting and tracking the hand.
+4. Moving the index fingertip over keyboard keys.
+5. Highlighting a selected key.
+6. Pinching to type letters.
+7. Using SPACE and BACKSPACE.
+8. Displaying the final typed text.
+
+---
+
+## 🙌 Acknowledgments
+
+Special thanks to the developers and researchers behind:
+
+- Google MediaPipe for the pretrained hand tracking solution.
+- OpenCV for its computer vision tools.
+- Streamlit and Streamlit-WebRTC for making real-time web interaction possible.
+- The open-source community for the resources and inspiration used throughout development.
+
+---
+
+**Developed as an AI/ML project exploring real-time computer vision, hand tracking, and gesture-based human-computer interaction.**
