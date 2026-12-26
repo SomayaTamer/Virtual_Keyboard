@@ -6,6 +6,9 @@
     <strong>Try the Virtual Gesture Keyboard</strong>
   </a>
   <br>
+  🎥 <strong>Video Demo:</strong>
+  <a href="docs/demo/demo.mp4">Watch the project walkthrough</a>
+  <br>
   💻 <strong>Source Code:</strong>
   <a href="https://github.com/SomayaTamer/Virtual_Keyboard">GitHub Repository</a>
 </p>
@@ -64,20 +67,21 @@
 2. [Project Objectives](#-project-objectives)
 3. [How It Works](#-how-it-works)
 4. [Features](#-features)
-5. [Technologies Used](#-technologies-used)
-6. [System Architecture](#-system-architecture)
-7. [Hand Tracking and Gesture Recognition](#-hand-tracking-and-gesture-recognition)
-8. [Gesture Recognition Logic](#-gesture-recognition-logic)
-9. [Project Structure](#-project-structure)
-10. [Jupyter Notebook and Experiments](#-jupyter-notebook-and-experiments)
-11. [Model Evaluation](#-model-evaluation)
-12. [Installation and Setup](#-installation-and-setup)
-13. [Running the Application](#-running-the-application)
-14. [Deployment](#-deployment)
-15. [Future Improvements](#-future-improvements)
-16. [References](#-references)
-17. [Demo](#-demo)
-18. [Acknowledgments](#-acknowledgments)
+5. [Application Screenshots](#-application-screenshots)
+6. [Technologies Used](#-technologies-used)
+7. [System Architecture](#-system-architecture)
+8. [Hand Tracking and Gesture Recognition](#-hand-tracking-and-gesture-recognition)
+9. [Gesture Recognition Logic](#-gesture-recognition-logic)
+10. [Project Structure](#-project-structure)
+11. [Jupyter Notebook and Experiments](#-jupyter-notebook-and-experiments)
+12. [Model Evaluation](#-model-evaluation)
+13. [Installation and Setup](#-installation-and-setup)
+14. [Running the Application](#-running-the-application)
+15. [Deployment](#-deployment)
+16. [Future Improvements](#-future-improvements)
+17. [References](#-references)
+18. [Demo](#-demo)
+19. [Acknowledgments](#-acknowledgments)
 
 ---
 
@@ -186,6 +190,57 @@ The application follows a **Hover + Pinch** interaction mechanism.
 
 ---
 
+## 🖼️ Application Screenshots
+
+The screenshots below show the main stages of the user experience, from opening the application to typing with hand gestures.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>01 · Home Screen</strong><br>
+      <a href="docs/screenshots/01_home_screen.png">
+        <img src="docs/screenshots/01_home_screen.png" alt="Virtual Gesture Keyboard home screen" width="100%">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <strong>02 · Camera Permission</strong><br>
+      <a href="docs/screenshots/02_camera_permission.png">
+        <img src="docs/screenshots/02_camera_permission.png" alt="Browser camera permission step" width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>03 · Hand Detection</strong><br>
+      <a href="docs/screenshots/03_hand_detection.png">
+        <img src="docs/screenshots/03_hand_detection.png" alt="Hand detection and landmark tracking" width="100%">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <strong>04 · Key Hover</strong><br>
+      <a href="docs/screenshots/04_key_hover.png">
+        <img src="docs/screenshots/04_key_hover.png" alt="Index fingertip hovering over a virtual keyboard key" width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>05 · Pinch Selection</strong><br>
+      <a href="docs/screenshots/05_pinch_selection.png">
+        <img src="docs/screenshots/05_pinch_selection.png" alt="Pinch gesture selecting a virtual keyboard key" width="100%">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <strong>06 · Typed Text</strong><br>
+      <a href="docs/screenshots/06_typed_text.png">
+        <img src="docs/screenshots/06_typed_text.png" alt="Text entered using the virtual gesture keyboard" width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
@@ -257,6 +312,12 @@ The application is organized into separate modules to keep preprocessing, hand t
                          v
                 Streamlit User Interface
 ```
+
+### Architecture Diagram
+
+A standalone version of the system architecture diagram is available in the repository:
+
+[View the system architecture diagram](docs/architecture/01_diagram)
 
 ### Module Responsibilities
 
@@ -408,6 +469,21 @@ Virtual_Keyboard/
 ├── css/
 │   └── style.css
 │
+├── docs/
+│   ├── screenshots/
+│   │   ├── 01_home_screen.png
+│   │   ├── 02_camera_permission.png
+│   │   ├── 03_hand_detection.png
+│   │   ├── 04_key_hover.png
+│   │   ├── 05_pinch_selection.png
+│   │   └── 06_typed_text.png
+│   │
+│   ├── demo/
+│   │   └── demo.mp4
+│   │
+│   └── architecture/
+│       └── 01_diagram
+│
 ├── model/
 │   ├── __init__.py
 │   ├── hand_tracking.py
@@ -434,6 +510,10 @@ Virtual_Keyboard/
 |---|---|
 | `assets/` | Sample open-hand and pinch-gesture images used for experimentation and testing |
 | `css/` | Custom styling for the Streamlit application |
+| `docs/` | Project documentation assets, screenshots, demo video, and architecture diagram |
+| `docs/screenshots/` | Six application screenshots covering the main interaction flow |
+| `docs/demo/` | Recorded application walkthrough (`demo.mp4`) |
+| `docs/architecture/` | Standalone system architecture diagram |
 | `model/` | Hand tracking, preprocessing, gesture recognition, and keyboard modules |
 | `notebooks/` | Main experimentation notebook and MediaPipe setup guide |
 | `app.py` | Main Streamlit application |
@@ -812,20 +892,27 @@ The following resources were used for learning, implementation, and future explo
 
 ## 🎥 Demo
 
-A demonstration video or GIF can be added here to showcase the application's functionality.
+The full walkthrough is included in the repository at `docs/demo/demo.mp4`. It demonstrates the complete interaction flow, from camera access and hand tracking to selecting keys and entering text.
 
-**[PLACEHOLDER – Add project demonstration video or GIF here]**
+<p align="center">
+  <a href="docs/demo/demo.mp4">
+    <img src="docs/screenshots/06_typed_text.png" alt="Click to open the Virtual Gesture Keyboard demonstration video" width="85%">
+  </a>
+  <br>
+  <strong><a href="docs/demo/demo.mp4">▶ Watch the full demo video (MP4)</a></strong>
+  <br>
+  <em>Click the preview image or the link above to open the complete demonstration.</em>
+</p>
 
-Suggested demonstration sequence:
+### What the Demo Shows
 
-1. Launching the application.
-2. Allowing webcam access.
-3. Detecting and tracking the hand.
-4. Moving the index fingertip over keyboard keys.
-5. Highlighting a selected key.
-6. Pinching to type letters.
-7. Using SPACE and BACKSPACE.
-8. Displaying the final typed text.
+1. Opening the application and allowing camera access.
+2. Detecting the hand and tracking its landmarks.
+3. Moving the index fingertip over the virtual keyboard.
+4. Highlighting a hovered key.
+5. Pinching to select and type a character.
+6. Using keyboard controls such as SPACE and BACKSPACE.
+7. Displaying the resulting typed text.
 
 ---
 
