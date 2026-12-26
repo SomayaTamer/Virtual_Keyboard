@@ -1,17 +1,64 @@
 # ⌨️ Virtual Gesture Keyboard
 
-\<p align="center">   \<strong>A real-time, touchless virtual keyboard powered by Computer Vision and Hand Gesture Recognition.\</strong> \</p>
+<p align="center">
+  🚀 <strong>Live Demo:</strong>
+  <a href="https://virtual-gesture-keyboard.streamlit.app/">
+    <strong>Try the Virtual Gesture Keyboard</strong>
+  </a>
+  <br>
+  💻 <strong>Source Code:</strong>
+  <a href="https://github.com/SomayaTamer/Virtual_Keyboard">GitHub Repository</a>
+</p>
 
-\<p align="center">   \<a href="[https://www.python.org/](https://www.python.org/)">     \<img src="[https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \</a>   \<a href="[https://opencv.org/](https://opencv.org/)">     \<img src="[https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)" alt="OpenCV">   \</a>   \<a href="[https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)">     \<img src="[https://img.shields.io/badge/MediaPipe-Hand%20Tracking-0097A7?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/MediaPipe-Hand%20Tracking-0097A7?style=for-the-badge\&logo=google\&logoColor=white)" alt="MediaPipe">   \</a>   \<a href="[https://streamlit.io/](https://streamlit.io/)">     \<img src="[https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit">   \</a>   \<a href="[https://github.com/whitphx/streamlit-webrtc](https://github.com/whitphx/streamlit-webrtc)">     \<img src="[https://img.shields.io/badge/Streamlit--WebRTC-Real--Time%20Video-FF4B4B?style=for-the-badge&logo=webrtc&logoColor=white](https://img.shields.io/badge/Streamlit--WebRTC-Real--Time%20Video-FF4B4B?style=for-the-badge\&logo=webrtc\&logoColor=white)" alt="Streamlit WebRTC">   \</a>   \<a href="[https://numpy.org/](https://numpy.org/)">     \<img src="[https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy">   \</a>   \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)">     \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas">   \</a>   \<a href="[https://jupyter.org/](https://jupyter.org/)">     \<img src="[https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" alt="Jupyter">   \</a> \</p>
+<p align="center">
+  <strong>A real-time, touchless virtual keyboard powered by Computer Vision and Hand Gesture Recognition.</strong>
+  <br>
+  Type using hand movements — no physical keyboard required.
+</p>
 
-\<p align="center">   \<a href="[https://virtual-gesture-keyboard.streamlit.app/](https://virtual-gesture-keyboard.streamlit.app/)">     \<img src="[https://img.shields.io/badge/Live%20Demo-Try%20the%20Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Live%20Demo-Try%20the%20Application-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Live Demo">   \</a>   \<a href="[https://github.com/SomayaTamer/Virtual_Keyboard](https://github.com/SomayaTamer/Virtual_Keyboard)">     \<img src="[https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Repository">   \</a> \</p>
+<p align="center">
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12">
+  </a>
+  <a href="https://opencv.org/">
+    <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+  </a>
+  <a href="https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker">
+    <img src="https://img.shields.io/badge/MediaPipe-Hand%20Tracking-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe">
+  </a>
+  <a href="https://streamlit.io/">
+    <img src="https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+  </a>
+  <a href="https://github.com/whitphx/streamlit-webrtc">
+    <img src="https://img.shields.io/badge/Streamlit--WebRTC-Real--Time%20Video-FF4B4B?style=for-the-badge&logo=webrtc&logoColor=white" alt="Streamlit WebRTC">
+  </a>
+  <a href="https://numpy.org/">
+    <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  </a>
+  <a href="https://pandas.pydata.org/">
+    <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  </a>
+  <a href="https://jupyter.org/">
+    <img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+  </a>
+</p>
 
-\<p align="center">   \<em>Type naturally using hand gestures — no physical keyboard required.\</em> \</p>
+<p align="center">
+  <a href="https://virtual-gesture-keyboard.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live%20Demo-Try%20the%20Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
+  </a>
+  <a href="https://github.com/SomayaTamer/Virtual_Keyboard">
+    <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository">
+  </a>
+</p>
+
+<p align="center">
+  <strong>Move your index finger to select a key and pinch your fingers to type!</strong>
+</p>
 
 ---
 
 ## 📌 Table of Contents
-
 
 1. [Project Overview](#-project-overview)
 2. [Project Objectives](#-project-objectives)
@@ -28,7 +75,7 @@
 13. [Running the Application](#-running-the-application)
 14. [Deployment](#-deployment)
 15. [Future Improvements](#-future-improvements)
-16. [Inspiration and References](#-inspiration-and-references)
+16. [References](#-references)
 17. [Demo](#-demo)
 18. [Acknowledgments](#-acknowledgments)
 
@@ -36,36 +83,40 @@
 
 ## 📖 Project Overview
 
-The Virtual Gesture Keyboard is a computer vision application that allows users to interact with a virtual QWERTY keyboard using hand gestures.
+The **Virtual Gesture Keyboard** is a computer vision application that allows users to interact with a virtual QWERTY keyboard using hand gestures.
 
-Instead of physically pressing keys, users control the keyboard through their webcam. The system tracks hand movements, identifies the positions of specific fingertips, and recognizes pinch gestures to simulate key presses.
+Instead of physically pressing keys, users control the keyboard through their webcam. The application tracks hand movements, identifies fingertip positions, and recognizes pinch gestures to simulate keyboard input.
 
-The project combines **MediaPipe Hand Tracking, OpenCV, and a custom rule-based gesture recognition system** to create a real-time touchless typing experience.
+The system combines:
 
-The application provides visual feedback during interaction, including hand landmarks, fingertip positions, the currently hovered key, the detected gesture, and the distance between the thumb and index fingertips.
+- **MediaPipe:** Pretrained hand detection and landmark tracking.
+- **OpenCV:** Image processing and real-time frame visualization.
+- **Custom Gesture Recognition:** A rule-based pinch detection algorithm.
+- **Streamlit:** An interactive web interface.
+- **Streamlit-WebRTC:** Real-time webcam streaming.
 
-The project also includes a Jupyter Notebook documenting the experimentation, analysis, preprocessing, threshold selection, and evaluation process behind the gesture recognition system.
+A Jupyter Notebook is also included to document the experimentation, landmark analysis, preprocessing, threshold selection, and evaluation behind the final application.
 
 ## 🎯 Project Objectives
 
-The main objectives of this project are:
+The main objectives of this project are to:
 
 - Develop a real-time hand tracking system using computer vision.
 - Detect and extract the 21 hand landmarks provided by MediaPipe.
-- Identify specific fingertip positions for gesture interaction.
+- Identify fingertip positions for gesture-based interaction.
 - Implement a custom pinch gesture recognition algorithm.
 - Calculate the Euclidean distance between the thumb and index fingertips.
 - Develop an interactive virtual QWERTY keyboard.
 - Implement hover-based key selection and pinch-based typing.
 - Provide real-time visual feedback through the webcam.
-- Evaluate gesture recognition performance using multiple test images and classification metrics.
-- Deploy the application through Streamlit Community Cloud.
+- Evaluate gesture recognition performance using sample images and classification metrics.
+- Deploy the application using Streamlit Community Cloud.
 
 ---
 
 ## 🖥️ How It Works
 
-The application follows a **Hover + Pinch interaction mechanism**.
+The application follows a **Hover + Pinch** interaction mechanism.
 
 1. The webcam captures the user's hand in real time.
 2. MediaPipe detects the hand and extracts its 21 landmarks.
@@ -73,65 +124,65 @@ The application follows a **Hover + Pinch interaction mechanism**.
 4. The index fingertip acts as the cursor and moves across the virtual keyboard.
 5. The key underneath the index fingertip becomes highlighted.
 6. The user brings the thumb and index finger together to perform a pinch gesture.
-7. The gesture recognition system detects the pinch and registers the hovered key.
+7. The gesture recognition algorithm detects the pinch and registers the hovered key.
 8. The selected character is added to the typed text.
 9. The user releases the pinch before selecting another key.
 
-Special keyboard keys are also supported:
+### Supported Keyboard Keys
 
 | Key | Function |
 |---|---|
-| SPACE | Inserts a space |
-| BACKSPACE | Deletes the last character |
-| DELETE | Deletes the last character |
-| ENTER | Inserts a new line |
-| Letter keys | Add the selected character |
+| Letter keys | Insert the selected character |
+| SPACE | Insert a space |
+| BACKSPACE | Delete the last character |
+| DELETE | Delete the last character |
+| ENTER | Insert a new line |
 
-The application uses a pinch transition to register a key press only once per pinch action. The user must release the pinch before another key can be registered.
+**Key selection behavior:** A pinch transition registers a key only once per pinch action. The user must release the pinch before another key can be selected.
 
 ---
 
 ## ✨ Features
 
 ### Real-Time Hand Tracking
+
 - Webcam-based hand detection using MediaPipe.
 - Detection of 21 hand landmarks.
-- Real-time landmark visualization.
+- Real-time hand landmark visualization.
 - Tracking of the thumb and index fingertips.
 
-### Gesture Recognition
-- Custom pinch gesture recognition.
+### Custom Gesture Recognition
+
+- Rule-based pinch gesture detection.
 - Euclidean distance calculation between fingertips.
 - Configurable pinch threshold.
 - Real-time gesture classification.
 
 ### Interactive Virtual Keyboard
-- QWERTY keyboard layout.
+
+- Virtual QWERTY keyboard layout.
 - Index-finger cursor positioning.
 - Hover-based key highlighting.
 - Pinch-based key selection.
 - SPACE, BACKSPACE, DELETE, and ENTER functionality.
 
 ### Visual Feedback
+
 - Mirrored webcam feed for natural interaction.
-- Yellow circle around the index fingertip.
-- Blue/orange circle around the thumb fingertip.
+- Visual indicators around the thumb and index fingertips.
 - Highlighted hovered key.
 - Live gesture status.
-- Live fingertip distance.
+- Real-time fingertip distance.
 - Currently hovered key.
 - Live typed-text preview.
 
-### Text Display
-- Displays the entered text underneath the webcam.
-- Updates the displayed text periodically.
-- Preserves typed text in shared application state.
-
 ### User Interface
-- Streamlit-based web interface.
+
+- Streamlit-based web application.
 - Custom CSS styling.
 - Blue and sky-blue visual theme.
 - Responsive page layout.
+- Typed text displayed underneath the webcam.
 
 ---
 
@@ -140,17 +191,17 @@ The application uses a pinch transition to register a key press only once per pi
 | Technology | Purpose |
 |---|---|
 | Python 3.12 | Main programming language |
-| OpenCV | Image processing, webcam frames, drawing, and visualization |
+| OpenCV | Image processing, frame manipulation, and visualization |
 | MediaPipe | Pretrained hand detection and landmark tracking |
-| NumPy | Numerical operations |
-| Pandas | Landmark data and evaluation tables |
+| NumPy | Numerical operations and coordinate calculations |
+| Pandas | Landmark data handling and evaluation tables |
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
 | Scikit-learn | Confusion matrices and evaluation metrics |
 | Streamlit | Interactive web application |
 | Streamlit-WebRTC | Real-time webcam streaming |
 | PyAV | Video frame processing |
-| Threading | Shared state synchronization |
+| Threading | Shared application state synchronization |
 | Jupyter Notebook | Experimentation and documentation |
 | Git and GitHub | Version control and project hosting |
 | Streamlit Community Cloud | Application deployment |
@@ -159,59 +210,59 @@ The application uses a pinch transition to register a key press only once per pi
 
 ## 🏗️ System Architecture
 
-The project is divided into separate modules to keep image processing, hand tracking, gesture recognition, and keyboard interaction organized.
+The application is organized into separate modules to keep preprocessing, hand tracking, gesture recognition, and keyboard interaction independent and maintainable.
 
 ### Application Workflow
 
 ```text
-                  Webcam Input
-                       |
-                       v
-                Video Frame Capture
-                       |
-                       v
-                 Frame Preprocessing
-                 (OpenCV / RGB)
-                       |
-                       v
-                MediaPipe Hand Tracking
-                       |
-                       v
-               Extract 21 Hand Landmarks
-                       |
-                       v
-             Identify Thumb and Index Tips
-                  (Landmarks 4 and 8)
-                       |
-              +--------+--------+
-              |                 |
-              v                 v
-       Index Finger       Thumb-Index
-       Cursor Position    Distance Calculation
-              |                 |
-              v                 v
-       Keyboard Hover      Gesture Recognition
-              |                 |
-              +--------+--------+
-                       |
-                       v
-                 Pinch Detection
-                       |
-                       v
-               Register Selected Key
-                       |
-                       v
-                 Update Typed Text
-                       |
-                       v
-             Streamlit User Interface
+                    Webcam Input
+                         |
+                         v
+                  Video Frame Capture
+                         |
+                         v
+                   Frame Preprocessing
+                    (OpenCV / RGB)
+                         |
+                         v
+                 MediaPipe Hand Tracking
+                         |
+                         v
+                Extract 21 Hand Landmarks
+                         |
+                         v
+              Identify Thumb and Index Tips
+                    (Landmarks 4 and 8)
+                         |
+              +----------+----------+
+              |                     |
+              v                     v
+       Index Finger Cursor    Thumb-Index Distance
+           Position               Calculation
+              |                     |
+              v                     v
+       Keyboard Hover         Gesture Recognition
+              |                     |
+              +----------+----------+
+                         |
+                         v
+                   Pinch Detection
+                         |
+                         v
+                 Register Selected Key
+                         |
+                         v
+                   Update Typed Text
+                         |
+                         v
+                Streamlit User Interface
 ```
 
 ### Module Responsibilities
 
 **1. `preprocess.py`**
 
-Responsible for preparing incoming webcam frames before hand detection.
+Prepares incoming webcam frames before hand detection.
 
 - Resizes frames to the configured dimensions.
 - Converts images from BGR to RGB.
@@ -219,7 +270,7 @@ Responsible for preparing incoming webcam frames before hand detection.
 
 **2. `hand_tracking.py`**
 
-Responsible for initializing and managing MediaPipe Hands.
+Initializes and manages MediaPipe Hands.
 
 - Initializes the pretrained hand tracking solution.
 - Detects hands in incoming frames.
@@ -230,13 +281,13 @@ Responsible for initializing and managing MediaPipe Hands.
 
 Contains the custom gesture recognition logic.
 
-- Calculates the distance between thumb and index fingertips.
+- Calculates the distance between the thumb and index fingertips.
 - Compares the distance against the pinch threshold.
 - Returns the detected gesture and distance.
 
 **4. `keyboard.py`**
 
-Handles the virtual keyboard.
+Manages the virtual keyboard.
 
 - Defines the QWERTY keyboard layout.
 - Calculates key positions.
@@ -249,12 +300,12 @@ Handles the virtual keyboard.
 Connects all modules into the final application.
 
 - Configures Streamlit.
-- Loads the custom CSS.
+- Loads custom CSS.
 - Captures and processes webcam frames.
 - Coordinates hand tracking and gesture recognition.
 - Handles keyboard interactions.
 - Maintains typed text.
-- Displays the final interface.
+- Displays the application interface.
 
 ---
 
@@ -262,9 +313,9 @@ Connects all modules into the final application.
 
 ### MediaPipe Hand Tracking
 
-The project uses Google's pretrained MediaPipe Hands solution.
+The project uses Google's pretrained **MediaPipe Hands** solution to detect and track hand landmarks.
 
-The model detects a hand and identifies **21 landmarks**, representing important hand joints and fingertip positions.
+The model identifies **21 landmarks** representing important hand joints and fingertip positions.
 
 Each landmark contains three coordinates:
 
@@ -274,14 +325,14 @@ Each landmark contains three coordinates:
 
 The X and Y coordinates are normalized relative to the image dimensions.
 
-The two landmarks used for gesture recognition are:
+### Important Landmarks
 
 | Landmark | ID | Purpose |
 |---|---:|---|
 | Thumb Tip | 4 | First point used for pinch detection |
-| Index Finger Tip | 8 | Cursor position and second point for pinch detection |
+| Index Finger Tip | 8 | Cursor position and second point used for pinch detection |
 
-The remaining landmarks are used to visualize the hand structure and provide additional tracking information.
+The remaining landmarks help visualize the hand structure and provide additional tracking information.
 
 ### MediaPipe Model Components
 
@@ -293,6 +344,7 @@ MediaPipe Hands uses two main model components:
 The project uses the pretrained implementation rather than training these models from scratch.
 
 **Original resources:**
+
 - [Google MediaPipe Hand Landmarker Documentation](https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker)
 - [MediaPipe Hands Research Paper](https://arxiv.org/abs/2006.10214)
 - [MediaPipe Hand Tracking Model Card](https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Hand%20Tracking%20%28Lite_Full%29%20with%20Fairness%20Oct%202021.pdf)
@@ -301,9 +353,9 @@ The project uses the pretrained implementation rather than training these models
 
 ## 🧠 Gesture Recognition Logic
 
-This project does not train a separate deep learning classifier for gestures.
+This project does not train a separate deep learning classifier for gesture recognition.
 
-Instead, it uses MediaPipe's pretrained hand tracking model to extract landmarks and implements a custom rule-based recognition algorithm.
+Instead, it uses MediaPipe's pretrained hand tracking model to extract landmarks and implements a **custom rule-based recognition algorithm**.
 
 ### Euclidean Distance
 
@@ -315,8 +367,8 @@ d = \sqrt{(x_4-x_8)^2+(y_4-y_8)^2}
 
 Where:
 
-- \(x_4,y_4\): Thumb tip coordinates.
-- \(x_8,y_8\): Index fingertip coordinates.
+- \(x_4, y_4\): Thumb tip coordinates.
+- \(x_8, y_8\): Index fingertip coordinates.
 - \(d\): Distance between the two fingertips.
 
 ### Classification Rules
@@ -336,9 +388,7 @@ This threshold was selected through experimentation and live webcam testing.
 
 When the thumb and index finger move closer together, their Euclidean distance decreases.
 
-This makes the distance a simple and computationally efficient feature for distinguishing between an open-finger position and a pinch gesture.
-
-The approach avoids the need to train a separate gesture classification model.
+This provides a simple and computationally efficient way to distinguish between an open-finger position and a pinch gesture, without needing to train a separate gesture classification model.
 
 ---
 
@@ -375,8 +425,7 @@ Virtual_Keyboard/
 ├── README.md
 ├── requirements.txt
 ├── packages.txt
-├── .gitignore
-└── venv/                    # Local virtual environment (not committed)
+└── .gitignore
 ```
 
 ### Folder Description
@@ -385,21 +434,20 @@ Virtual_Keyboard/
 |---|---|
 | `assets/` | Sample open-hand and pinch-gesture images used for experimentation and testing |
 | `css/` | Custom styling for the Streamlit application |
-| `model/` | Hand tracking, preprocessing, prediction, and keyboard modules |
+| `model/` | Hand tracking, preprocessing, gesture recognition, and keyboard modules |
 | `notebooks/` | Main experimentation notebook and MediaPipe setup guide |
 | `app.py` | Main Streamlit application |
 | `requirements.txt` | Python package dependencies |
 | `packages.txt` | Linux system dependencies required by Streamlit Cloud |
 | `.gitignore` | Excludes virtual environments and unnecessary generated files |
-| `venv/` | Local isolated Python environment |
+
+**Note:** The local virtual environment (`venv/`) is not committed to the repository.
 
 ---
 
 ## 📓 Jupyter Notebook and Experiments
 
-The project includes a Jupyter Notebook that documents the development and experimentation process behind the final application.
-
-The notebook is organized into the following sections.
+The project includes a Jupyter Notebook documenting the development and experimentation process behind the final application.
 
 ### 1. Import Modules
 
@@ -426,13 +474,12 @@ The project does not require a conventional training dataset because it uses a p
 
 ### 3. Analysis and Visualization
 
-This section explores hand detection and the relationship between the thumb and index fingertips.
+Explores hand detection and the relationship between the thumb and index fingertips.
 
-It includes:
+Includes:
 
 - Image selection through webcam, file upload, or sample images.
-- Hand detection.
-- Landmark visualization.
+- Hand detection and landmark visualization.
 - Extraction of the 21 landmark coordinates.
 - X-Y coordinate scatter plots.
 - Z-coordinate visualization.
@@ -478,9 +525,9 @@ Evaluates the recognition algorithm using:
 - Recall.
 - F1-score.
 
-The notebook compares the original threshold of 0.1 against the updated experimental threshold of 0.07128257060001571.
+The notebook compares the original threshold of `0.1` against an updated experimental threshold of `0.07128257060001571`.
 
-### 7. Exporting the Model
+### 7. Model Export
 
 Since the project uses MediaPipe's pretrained hand tracking model and a custom rule-based classifier, no custom model training checkpoints or weights need to be exported.
 
@@ -490,15 +537,15 @@ The gesture recognition logic is implemented directly in Python, while MediaPipe
 
 ## 📊 Model Evaluation
 
-The initial gesture recognition system used a threshold of 0.1.
+The initial gesture recognition system used a threshold of `0.1`.
 
 During testing, some pinch images were incorrectly classified because their fingertip distances exceeded the original threshold.
 
-The threshold was subsequently adjusted to 0.07128257060001571 for the notebook's six-image experiment.
+The threshold was subsequently adjusted to `0.07128257060001571` for the notebook's six-image experiment.
 
 ### Experimental Results
 
-| Metric | Original Threshold (0.1) | Updated Threshold (0.07128257060001571) |
+| Metric | Original Threshold (`0.1`) | Updated Threshold (`0.07128257060001571`) |
 |---|---:|---:|
 | Accuracy | 66.67% | 100% |
 | Correct Predictions | 4/6 | 6/6 |
@@ -511,12 +558,12 @@ Additional testing is needed to evaluate performance under different lighting co
 
 ### Threshold Configuration
 
-The notebook's experimental threshold and the application's live webcam threshold are currently different:
+The notebook's experimental threshold and the application's live webcam threshold are currently different.
 
 | Component | Threshold |
 |---|---:|
-| Notebook experiment | 0.07128257060001571 |
-| Streamlit application | 0.035 |
+| Notebook experiment | `0.07128257060001571` |
+| Streamlit application | `0.035` |
 
 The application threshold was calibrated separately for live interaction. These values should not be treated as directly comparable without testing the same images and preprocessing pipeline.
 
@@ -532,7 +579,7 @@ Before setting up the project, make sure you have:
 - Git.
 - Visual Studio Code or another Python IDE.
 - A webcam.
-- A working internet connection for installing dependencies.
+- An internet connection for installing dependencies.
 
 ### 1. Clone the Repository
 
@@ -579,6 +626,7 @@ pip install -r requirements.txt
 To use the same virtual environment for the notebook:
 
 ```bash
+python -m pip install ipykernel
 python -m ipykernel install --user --name virtual-keyboard --display-name "Python (Virtual Keyboard)"
 ```
 
@@ -589,7 +637,7 @@ In Visual Studio Code:
 1. Open `notebooks/Virtual_Keyboard.ipynb`.
 2. Click **Select Kernel**.
 3. Choose **Python Environments**.
-4. Select the interpreter inside the project's `venv` folder or select `Python (Virtual Keyboard)`.
+4. Select the interpreter inside the project's `venv` folder or choose `Python (Virtual Keyboard)`.
 5. Confirm that the selected interpreter points to the project's virtual environment.
 
 The notebook and Streamlit application can use the same virtual environment.
@@ -607,7 +655,7 @@ For example:
 
 Using Python 3.12 and the pinned project dependencies helped establish a compatible environment for the final application.
 
-**Note:** The final application environment does not need TensorFlow. It is not used by the current gesture recognition implementation.
+**Note:** TensorFlow is not required by the final application. It is not used by the current gesture recognition implementation.
 
 ---
 
@@ -647,9 +695,9 @@ http://localhost:8501
 
 The application is deployed using **Streamlit Community Cloud**.
 
-Deployment link:
+### Live Application
 
-[Virtual Gesture Keyboard – Live Application](https://virtual-gesture-keyboard.streamlit.app/)
+🚀 **[Virtual Gesture Keyboard – Try the Live Application](https://virtual-gesture-keyboard.streamlit.app/)**
 
 ### Deployment Configuration
 
@@ -715,7 +763,7 @@ This architecture is a future exploration and is **not currently implemented** i
 
 ### 2. Improved Gesture Recognition
 
-- Test more gesture types.
+- Test additional gesture types.
 - Improve pinch detection consistency.
 - Explore adaptive thresholds.
 - Reduce false key selections.
@@ -746,7 +794,7 @@ This architecture is a future exploration and is **not currently implemented** i
 
 ---
 
-## 📚 Inspiration and References
+## 📚 References
 
 The following resources were used for learning, implementation, and future exploration.
 
@@ -764,7 +812,7 @@ The following resources were used for learning, implementation, and future explo
 
 ## 🎥 Demo
 
-A demonstration of the Virtual Gesture Keyboard will be added here.
+A demonstration video or GIF can be added here to showcase the application's functionality.
 
 **[PLACEHOLDER – Add project demonstration video or GIF here]**
 
@@ -785,11 +833,19 @@ Suggested demonstration sequence:
 
 Special thanks to the developers and researchers behind:
 
-- Google MediaPipe for the pretrained hand tracking solution.
-- OpenCV for its computer vision tools.
-- Streamlit and Streamlit-WebRTC for making real-time web interaction possible.
-- The open-source community for the resources and inspiration used throughout development.
+- **Google MediaPipe** for the pretrained hand tracking solution.
+- **OpenCV** for its computer vision tools.
+- **Streamlit and Streamlit-WebRTC** for making real-time web interaction possible.
+- **The open-source community** for the resources and inspiration used throughout development.
 
 ---
 
-**Developed as an AI/ML project exploring real-time computer vision, hand tracking, and gesture-based human-computer interaction.**
+<p align="center">
+  <strong>Developed as an AI/ML project exploring real-time computer vision, hand tracking, and gesture-based human-computer interaction.</strong>
+</p>
+
+<p align="center">
+  ⌨️ <a href="https://virtual-gesture-keyboard.streamlit.app/"><strong>Try the Live Application</strong></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/SomayaTamer/Virtual_Keyboard"><strong>View Source Code</strong></a>
+</p>
