@@ -317,7 +317,9 @@ The application is organized into separate modules to keep preprocessing, hand t
 
 A standalone version of the system architecture diagram is available in the repository:
 
-[View the system architecture diagram](docs/architecture/01_diagram.png)
+<p align="center">
+  <img src="docs/architecture/01_diagram.png" width="800" alt="System Architecture Diagram">
+</p>
 
 ### Module Responsibilities
 
