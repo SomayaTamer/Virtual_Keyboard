@@ -1,8 +1,6 @@
 # ⌨️ Virtual Gesture Keyboard
 
-\<p align="center">
-&#x20; \<strong>A real-time, touchless virtual keyboard powered by Computer Vision and Hand Gesture Recognition.\</strong>
-\</p>
+\<p align="center">   \<strong>A real-time, touchless virtual keyboard powered by Computer Vision and Hand Gesture Recognition.\</strong> \</p>
 
 \<p align="center">   \<a href="[https://www.python.org/](https://www.python.org/)">     \<img src="[https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \</a>   \<a href="[https://opencv.org/](https://opencv.org/)">     \<img src="[https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)" alt="OpenCV">   \</a>   \<a href="[https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)">     \<img src="[https://img.shields.io/badge/MediaPipe-Hand%20Tracking-0097A7?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/MediaPipe-Hand%20Tracking-0097A7?style=for-the-badge\&logo=google\&logoColor=white)" alt="MediaPipe">   \</a>   \<a href="[https://streamlit.io/](https://streamlit.io/)">     \<img src="[https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit">   \</a>   \<a href="[https://github.com/whitphx/streamlit-webrtc](https://github.com/whitphx/streamlit-webrtc)">     \<img src="[https://img.shields.io/badge/Streamlit--WebRTC-Real--Time%20Video-FF4B4B?style=for-the-badge&logo=webrtc&logoColor=white](https://img.shields.io/badge/Streamlit--WebRTC-Real--Time%20Video-FF4B4B?style=for-the-badge\&logo=webrtc\&logoColor=white)" alt="Streamlit WebRTC">   \</a>   \<a href="[https://numpy.org/](https://numpy.org/)">     \<img src="[https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy">   \</a>   \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)">     \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas">   \</a>   \<a href="[https://jupyter.org/](https://jupyter.org/)">     \<img src="[https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" alt="Jupyter">   \</a> \</p>
 
@@ -12,11 +10,27 @@
 
 ---
 
-
-Move your index finger over a virtual keyboard, hover over a key, and pinch your thumb and index finger to type. The application uses MediaPipe for real-time hand tracking and OpenCV for image processing, with Streamlit providing the interactive web interface.
----
 ## 📌 Table of Contents
 
+
+1. [Project Overview](#-project-overview)
+2. [Project Objectives](#-project-objectives)
+3. [How It Works](#-how-it-works)
+4. [Features](#-features)
+5. [Technologies Used](#-technologies-used)
+6. [System Architecture](#-system-architecture)
+7. [Hand Tracking and Gesture Recognition](#-hand-tracking-and-gesture-recognition)
+8. [Gesture Recognition Logic](#-gesture-recognition-logic)
+9. [Project Structure](#-project-structure)
+10. [Jupyter Notebook and Experiments](#-jupyter-notebook-and-experiments)
+11. [Model Evaluation](#-model-evaluation)
+12. [Installation and Setup](#-installation-and-setup)
+13. [Running the Application](#-running-the-application)
+14. [Deployment](#-deployment)
+15. [Future Improvements](#-future-improvements)
+16. [Inspiration and References](#-inspiration-and-references)
+17. [Demo](#-demo)
+18. [Acknowledgments](#-acknowledgments)
 
 ---
 
